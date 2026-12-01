@@ -1,0 +1,8 @@
+.env
+models/
+llama.cpp*/
+llama-b*/
+*.tar.gz
+.DS_Store
+__pycache__/
+*.part

@@ -1,0 +1,22 @@
+[Unit]
+Description=Maze model (llama-server)
+After=network-online.target
+
+[Service]
+User=maze
+WorkingDirectory=/opt/maze-model
+EnvironmentFile=/opt/maze-model/.env
+ExecStart=/opt/maze-model/scripts/start.sh
+Restart=always
+RestartSec=3
+# Kalau batas ini terlampaui, proses dimatikan lalu dihidupkan ulang oleh Restart=always.
+MemoryMax=1700M
+# Hanya kalau LLAMA_EXTRA_ARGS berisi --load-mode mlock (pengganti --mlock sejak llama.cpp v1.x):
+#LimitMEMLOCK=infinity
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
