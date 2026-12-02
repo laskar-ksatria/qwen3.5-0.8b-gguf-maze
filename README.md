@@ -1,6 +1,6 @@
 # maze-model
 
-Menjalankan model Maze ([`laskar-ks/maze-qwen3.5-0.8b`](https://huggingface.co/laskar-ks/maze-qwen3.5-0.8b)) sebagai API `llama-server` di `127.0.0.1:4010`, untuk backend Rust di VPS yang sama. Spesifikasi lengkap ada di [`docs/requirement.md`](docs/requirement.md).
+Menjalankan model Maze ([`laskar-ks/maze-qwen3.5-0.8b`](https://huggingface.co/laskar-ks/maze-qwen3.5-0.8b)) sebagai API `llama-server` di `127.0.0.1:4010`, untuk backend Rust di VPS yang sama. Spesifikasi lengkap ada di [`docs/requirement.md`](docs/requirement.md). Cara deploy ada di [`docs/deployment.md`](docs/deployment.md), dan dokumentasi endpoint ada di [`docs/api.md`](docs/api.md).
 
 ```
 scripts/install_llama.sh    build llama-server pada LLAMA_CPP_REF
